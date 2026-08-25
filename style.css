@@ -1,0 +1,482 @@
+/* /* ================================
+   BANKAI - BLEACH THEME
+   ================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(105, 20, 150, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 10% 80%,
+      rgba(120, 10, 30, 0.15),
+      transparent 30%
+    ),
+    #08070c;
+
+  color: #eee;
+  font-family: "Inter", sans-serif;
+  line-height: 1.8;
+}
+
+/* ================================
+   HEADER
+   ================================ */
+
+header {
+  min-height: 420px;
+  padding: 100px 20px 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  background:
+    linear-gradient(to bottom, rgba(5, 4, 10, 0.15), #08070c),
+    radial-gradient(circle at center, rgba(130, 30, 180, 0.25), transparent 60%);
+
+  border-bottom: 1px solid rgba(180, 100, 255, 0.2);
+}
+
+header h1 {
+  font-family: "Cinzel", serif;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  letter-spacing: 5px;
+  text-transform: uppercase;
+
+  background: linear-gradient(90deg, #ffffff, #c98cff, #ffffff);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 0 30px rgba(160, 70, 255, 0.35);
+
+  margin-bottom: 30px;
+}
+
+.information {
+  max-width: 750px;
+  color: #c8c3d0;
+  font-size: 1.05rem;
+}
+
+.information mark {
+  background: transparent;
+  color: #d98cff;
+  font-weight: 700;
+
+  padding: 3px 8px;
+
+  border-bottom: 1px solid #a83de0;
+}
+
+/* Day announcement */
+
+.information-day {
+  display: inline-block;
+  margin-top: 8px;
+
+  color: #ff5d72;
+  text-shadow: 0 0 12px rgba(255, 50, 80, 0.5);
+
+  letter-spacing: 1px;
+}
+
+/* ================================
+   GENERAL CONTENT
+   ================================ */
+
+article {
+  width: min(1100px, 92%);
+  margin: 60px auto;
+}
+
+article h2 {
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+
+  margin-bottom: 25px;
+
+  color: #e8c8ff;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+section p {
+  color: #c9c6ce;
+  margin-bottom: 15px;
+}
+
+/* horizontal lines */
+
+hr {
+  border: none;
+  height: 1px;
+
+  width: min(1100px, 92%);
+  margin: 60px auto;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(174, 78, 255, 0.7),
+    transparent
+  );
+}
+
+/* ================================
+   URAHARA
+   ================================ */
+
+.urahara {
+  color: #d79aff;
+  font-size: 1.15rem;
+}
+
+.article-inf img {
+  display: block;
+
+  width: min(100%, 500px);
+  max-height: 500px;
+
+  object-fit: cover;
+
+  margin: 25px auto;
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(185, 90, 255, 0.4);
+
+  box-shadow:
+    0 0 30px rgba(130, 40, 200, 0.25),
+    0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Bankai name */
+
+.kannon {
+  color: #ff7190;
+  font-size: 1.15rem;
+}
+
+.name-bankai {
+  display: inline-block;
+
+  color: #d89cff;
+
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+}
+
+/* ================================
+   LINKS
+   ================================ */
+
+a {
+  color: #c98aff;
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    text-shadow 0.25s ease;
+}
+
+a:hover {
+  color: #5f4e6b;
+
+  text-shadow: 0 0 10px rgba(200, 100, 255, 0.8);
+}
+
+.link-Urahara {
+  display: inline-block;
+
+  margin-top: 15px;
+  padding: 10px 18px;
+
+  border: 1px solid rgba(190, 90, 255, 0.4);
+  border-radius: 8px;
+
+  background: rgba(120, 30, 160, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.link-Urahara:hover {
+  background: rgba(150, 50, 200, 0.2);
+
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(170, 70, 255, 0.25);
+}
+
+/* ================================
+   BANKAI LIST
+   ================================ */
+
+.bankai-list {
+  margin-top: 35px;
+}
+
+.bankai-li {
+  list-style: none;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+
+  margin: 0;
+  padding: 0;
+}
+
+.bankai-li li {
+  position: relative;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(40, 25, 50, 0.85),
+    rgba(12, 10, 18, 0.9)
+  );
+
+  border: 1px solid rgba(180, 90, 255, 0.25);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.bankai-li li::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 4px;
+  height: 100%;
+
+  background: linear-gradient(to bottom, #d66cff, #ff4768);
+}
+
+.bankai-li li:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(205, 110, 255, 0.65);
+
+  box-shadow: 0 20px 50px rgba(120, 30, 180, 0.25);
+}
+
+/* ================================
+   BANKAI TEXT
+   ================================ */
+
+.kis-bankai,
+.tensa-bankai {
+  font-size: 1.25rem;
+  font-family: "Cinzel", serif;
+
+  margin-bottom: 15px;
+}
+
+.kis-bankai {
+  color: #ff6d8a;
+}
+
+.tensa-bankai {
+  color: #8fc7ff;
+}
+
+/* ================================
+   BANKAI IMAGES
+   ================================ */
+
+.kis-bankai,
+.tensa-bankai {
+  display: block;
+}
+
+.bankai-li img {
+  width: 100%;
+
+  height: 330px;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  margin-top: 10px;
+
+  transition:
+    transform 0.5s ease,
+    filter 0.5s ease;
+}
+
+.bankai-li li:hover img {
+  transform: scale(1.03);
+
+  filter: brightness(1.08) contrast(1.05);
+}
+
+/* ================================
+   MORE INFORMATION
+   ================================ */
+
+.more-inf {
+  margin-top: 50px;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  background: rgba(20, 15, 28, 0.7);
+
+  border: 1px solid rgba(160, 80, 220, 0.2);
+}
+
+.more-inf > p {
+  color: #aaa3b4;
+  font-weight: 600;
+
+  margin-bottom: 15px;
+}
+
+.info-soul {
+  padding-left: 20px;
+  list-style: none;
+  margin: 0%;
+  padding: 0%;
+}
+
+.info-soul li {
+  margin: 10px 0;
+
+  color: #bcb6c5;
+}
+
+.info-soul a {
+  display: inline-block;
+
+  padding: 4px 10px;
+
+  border-radius: 6px;
+
+  transition: background 0.25s ease;
+}
+
+.info-soul a:hover {
+  background: rgba(160, 70, 220, 0.15);
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+
+footer {
+  padding: 35px 20px;
+
+  text-align: center;
+
+  color: #77717f;
+
+  border-top: 1px solid rgba(180, 90, 255, 0.15);
+
+  background: #050409;
+
+  font-size: 0.9rem;
+}
+
+/* ================================
+   SCROLLBAR
+   ================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07060a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#7425a8, #bd3c65);
+
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b84be8;
+}
+
+/* ================================
+   MOBILE
+   ================================ */
+
+@media (max-width: 700px) {
+  header {
+    min-height: 350px;
+    padding: 70px 20px;
+  }
+
+  header h1 {
+    letter-spacing: 2px;
+    font-size: 2rem;
+  }
+
+  .information {
+    font-size: 0.95rem;
+  }
+
+  article {
+    width: 90%;
+    margin: 40px auto;
+  }
+
+  article h2 {
+    font-size: 1.5rem;
+  }
+
+  .bankai-li {
+    grid-template-columns: 1fr;
+  }
+
+  .bankai-li img {
+    height: 260px;
+  }
+
+  .more-inf {
+    padding: 20px;
+  }
+}
